@@ -22,14 +22,18 @@
     ></script>
     <title>Blue Box</title>
   </head>
-  <body>
+  <body class="bg-info-subtle">
     <header>
       <!--navbar-->
-      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <nav class="navbar navbar-expand-lg bg-info">
         <div class="container-fluid">
           <a class="navbar-brand" href="index.html"
-            ><!--<img src="src/assets/icone.jfif" class="img-fluid w-25" alt="taiki e chinatsu">-->icone</a
-          >
+            ><img
+              src="src/assets/icone.jfif"
+              class="d-inline-block align-text-top"
+              alt="taiki e chinatsu"
+              height="40"
+          /></a>
           <button
             class="navbar-toggler"
             type="button"
@@ -68,7 +72,7 @@
                 >
                   personagens
                 </a>
-                <ul class="dropdown-menu">
+                <ul class="dropdown-menu bg-info-subtle">
                   <li>
                     <a class="dropdown-item" href="src/pages/principais.html"
                       >principais</a
@@ -92,21 +96,19 @@
         </div>
       </nav>
       <!--fim da navbar-->
+    </header>
 
+    <main class="container-fluid px-5">
       <!--inicio da pagina-->
       <div class="container text-center">
         <div class="row align-items-center">
           <div class="col-8">
-            <img
-              src="src/assets/images.jpg"
-              class="img-fluid rounded-top"
-              alt=""
-            />
+            <img src="src/assets/images.jpg" class="img-fluid rounded" alt="" />
           </div>
           <div class="col-4">
             <img
               src="src/assets/eff8be61-f37e-4d1a-9354-822266bac6e4.__CR0,0,600,180_PT0_SX600_V1___.png"
-              class="img-fluid rounded-top"
+              class="img-fluid rounded"
               alt=""
             />
 
@@ -119,9 +121,7 @@
           </div>
         </div>
       </div>
-    </header>
-    <!--fim do inicio da pagina-->
-    <main>
+      <!--fim do inicio da pagina-->
       <!--sinopse-->
       <article class="row">
         <div class="col-8">
@@ -138,8 +138,8 @@
       <article class="row">
         <div class="col"></div>
         <div class="col-8">
-          <h4 class="text-primary">informações gerais</h4>
-          <p>
+          <h4 class="text-primary text-end">informações gerais</h4>
+          <p class="text-end">
             o anime é propriedade da netflix, o mangá foi escrito pela autora,
             <ruby>三浦 糀 <rt>Miura Kouji</rt></ruby> Lorem ipsum dolor sit amet
             consectetur adipisicing elit. Necessitatibus sapiente optio animi
