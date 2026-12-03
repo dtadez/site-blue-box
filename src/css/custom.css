@@ -1,5 +1,5 @@
 .chii {
-    background-color: rgba(255, 166, 0, 0.473);
+    background-color: rgba(255, 185, 56, 0.473);
 }
 
 .kyo {
@@ -20,4 +20,12 @@
 
 .ayame {
     background-color: rgba(137, 43, 226, 0.575);
+}
+
+.personagem {
+    height:20rem;
+}
+
+.descricao {
+    font-size: 1.2rem;
 }
