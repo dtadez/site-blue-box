@@ -62,13 +62,14 @@
     font-size: 1.2rem;
 }
 
-footer {
+.footer {
     background-color: #2b0126;
     display: flex;
     flex-direction: column;
-    color:rgb(184, 183, 183);
+    color:rgb(236, 242, 255);
     justify-content: center;
     align-items: center;
     bottom: 0px;
     justify-items: center;
+    font-size: 1.2rem;
 }
